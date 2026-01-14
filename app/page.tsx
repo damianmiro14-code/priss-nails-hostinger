@@ -21,8 +21,8 @@ export default function HomePage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/priss-nails-manicura-borriol-hero.jpg"
-            alt="Manos con manicura sosteniendo una rosa"
+            src="/images/priss-nails-manicura-borriol-hero.webp"
+            alt="Manicura semipermanente en Borriol (Castellón) — Pris&apos;s Nails"
             fill
             priority
             sizes="100vw"
@@ -99,7 +99,7 @@ export default function HomePage() {
               <div className="relative min-h-[220px]">
                 <Image
                   src="/images/gallery-1.jpg"
-                  alt="Nail art personalizado"
+                  alt="Manicura semipermanente en Borriol (Castellón) — Pris&apos;s Nails"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"
@@ -125,7 +125,7 @@ export default function HomePage() {
               <div className="relative min-h-[220px]">
                 <Image
                   src="/images/gallery-2.jpg"
-                  alt="Manicura para hombres con acabado natural"
+                  alt="Manicura semipermanente en Borriol (Castellón) — Pris&apos;s Nails"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"
@@ -228,4 +228,6 @@ export default function HomePage() {
     </>
   );
 }
+
+
 
