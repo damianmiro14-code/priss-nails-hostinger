@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/metadata";
@@ -21,7 +21,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <Image
-            src="/images/home-hero.jpg"
+            src="/images/priss-nails-manicura-borriol-hero.jpg"
             alt="Manos con manicura sosteniendo una rosa"
             fill
             priority
@@ -34,13 +34,13 @@ export default function HomePage() {
         <Container>
           <div className="relative py-16 sm:py-24">
             <div className="max-w-xl">
-              <p className="text-xs font-semibold tracking-widest uppercase text-wine-700">Borriol · Castellón</p>
+              <p className="text-xs font-semibold tracking-widest uppercase text-wine-700">Borriol Â· CastellÃ³n</p>
               <h1 className="mt-4 font-serif text-4xl sm:text-5xl leading-tight text-wine-900">
                 {site.tagline}
               </h1>
               <p className="mt-6 text-sm sm:text-base leading-7 text-wine-900/70">
-                En <strong>{site.name}</strong> cuidamos cada detalle: manicura clásica, semipermanente, nail art a medida y
-                manicura para hombres. Reserva de forma rápida por WhatsApp.
+                En <strong>{site.name}</strong> cuidamos cada detalle: manicura clÃ¡sica, semipermanente, nail art a medida y
+                manicura para hombres. Reserva de forma rÃ¡pida por WhatsApp.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button as="link" href="/contacto/" variant="primary">
@@ -62,7 +62,7 @@ export default function HomePage() {
       <Section
         eyebrow="Servicios"
         title="Manicura pensada para tu estilo"
-        description="Elige un acabado natural, semipermanente o un diseño personalizado. Si tienes dudas, cuéntanos tu idea y te recomendamos la opción ideal."
+        description="Elige un acabado natural, semipermanente o un diseÃ±o personalizado. Si tienes dudas, cuÃ©ntanos tu idea y te recomendamos la opciÃ³n ideal."
       >
         <div className="grid gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
@@ -91,7 +91,7 @@ export default function HomePage() {
       <Section
         eyebrow="Especialidades"
         title="Nail Art y manicura para hombres"
-        description="Dos servicios con mucha demanda en Borriol: diseños a medida (del minimal al elaborado) y cuidado de manos masculino con acabado discreto."
+        description="Dos servicios con mucha demanda en Borriol: diseÃ±os a medida (del minimal al elaborado) y cuidado de manos masculino con acabado discreto."
       >
         <div className="grid gap-6 lg:grid-cols-2">
           <Card className="overflow-hidden">
@@ -108,7 +108,7 @@ export default function HomePage() {
               <div className="p-6">
                 <h3 className="font-serif text-xl text-wine-900">Nail Art en Borriol</h3>
                 <p className="mt-3 text-sm leading-7 text-wine-900/70">
-                  Diseños personalizados según tu estilo, temporada u ocasión. Envíanos una referencia por WhatsApp para
+                  DiseÃ±os personalizados segÃºn tu estilo, temporada u ocasiÃ³n. EnvÃ­anos una referencia por WhatsApp para
                   preparar tu cita con el tiempo adecuado.
                 </p>
                 <div className="mt-5">
@@ -134,7 +134,7 @@ export default function HomePage() {
               <div className="p-6">
                 <h3 className="font-serif text-xl text-wine-900">Manicura para hombres</h3>
                 <p className="mt-3 text-sm leading-7 text-wine-900/70">
-                  Cuidado y acabado discreto: manos limpias, cutícula trabajada e hidratación. Podemos dejar acabado natural o mate.
+                  Cuidado y acabado discreto: manos limpias, cutÃ­cula trabajada e hidrataciÃ³n. Podemos dejar acabado natural o mate.
                 </p>
                 <div className="mt-5">
                   <Button as="link" href="/manicura-hombre-borriol/" variant="primary">
@@ -148,9 +148,9 @@ export default function HomePage() {
       </Section>
 
       <Section
-        eyebrow="Galería"
-        title="Inspírate antes de reservar"
-        description="Una selección de acabados y estilos. Sustituye las imágenes placeholder por tus fotos reales para maximizar confianza y conversión."
+        eyebrow="GalerÃ­a"
+        title="InspÃ­rate antes de reservar"
+        description="Una selecciÃ³n de acabados y estilos. Sustituye las imÃ¡genes placeholder por tus fotos reales para maximizar confianza y conversiÃ³n."
       >
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {Array.from({ length: 6 }).map((_, i) => (
@@ -161,7 +161,7 @@ export default function HomePage() {
             >
               <Image
                 src={`/images/gallery-${i + 1}.jpg`}
-                alt={`Diseño de uñas ${i + 1}`}
+                alt={`DiseÃ±o de uÃ±as ${i + 1}`}
                 fill
                 sizes="(max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition duration-300 group-hover:scale-[1.02]"
@@ -171,7 +171,7 @@ export default function HomePage() {
         </div>
         <div className="mt-8">
           <Button as="link" href="/galeria/" variant="secondary">
-            Ver galería completa
+            Ver galerÃ­a completa
           </Button>
         </div>
       </Section>
@@ -179,7 +179,7 @@ export default function HomePage() {
       <Section
         eyebrow="Opiniones"
         title="Lo que dicen nuestras clientas y clientes"
-        description="No inventamos reseñas. Esta sección está preparada para integrar reseñas reales (por ejemplo, desde Google Business Profile) cuando las tengas."
+        description="No inventamos reseÃ±as. Esta secciÃ³n estÃ¡ preparada para integrar reseÃ±as reales (por ejemplo, desde Google Business Profile) cuando las tengas."
       >
         <Card>
           <CardContent>
@@ -187,13 +187,13 @@ export default function HomePage() {
               Cuando quieras, podemos:
             </p>
             <ul className="mt-4 space-y-2 text-sm text-wine-900/70">
-              <li>• Incrustar un widget con reseñas reales.</li>
-              <li>• Añadir enlaces directos a tu perfil de Google.</li>
-              <li>• Mostrar 3–6 testimonios verificados (solo con texto que nos facilites).</li>
+              <li>â€¢ Incrustar un widget con reseÃ±as reales.</li>
+              <li>â€¢ AÃ±adir enlaces directos a tu perfil de Google.</li>
+              <li>â€¢ Mostrar 3â€“6 testimonios verificados (solo con texto que nos facilites).</li>
             </ul>
             <div className="mt-6">
               <Button as="link" href="/opiniones/" variant="secondary">
-                Ver sección de opiniones
+                Ver secciÃ³n de opiniones
               </Button>
             </div>
           </CardContent>
@@ -205,12 +205,12 @@ export default function HomePage() {
           <div className="rounded-xl2 border border-wine-900/10 bg-white/70 shadow-soft p-8 sm:p-10">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
               <div className="max-w-2xl">
-                <p className="text-xs font-semibold tracking-widest uppercase text-wine-700">Reserva rápida</p>
+                <p className="text-xs font-semibold tracking-widest uppercase text-wine-700">Reserva rÃ¡pida</p>
                 <h2 className="mt-3 font-serif text-2xl sm:text-3xl text-wine-900">
-                  ¿Lista/o para tu próxima manicura?
+                  Â¿Lista/o para tu prÃ³xima manicura?
                 </h2>
                 <p className="mt-3 text-sm sm:text-base leading-7 text-wine-900/70">
-                  Escríbenos por WhatsApp y dinos qué servicio quieres. Si tienes una idea de nail art, adjunta una referencia.
+                  EscrÃ­benos por WhatsApp y dinos quÃ© servicio quieres. Si tienes una idea de nail art, adjunta una referencia.
                 </p>
               </div>
               <div className="flex gap-3">
@@ -228,3 +228,4 @@ export default function HomePage() {
     </>
   );
 }
+
